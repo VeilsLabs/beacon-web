@@ -1,0 +1,12 @@
+{
+  "name": "beacon-web",
+  "version": "0.1.0",
+  "description": "Beacon dashboard: zero-build, zero-dependency static app for beacon-core.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "test": "node --test test/*.test.js"
+  }
+}
